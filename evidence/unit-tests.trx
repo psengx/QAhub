@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="6736885e-ff60-4e7c-bb42-47533e7670d2" name="@cachy-pup 2026-12-01 22:11:11" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-01T22:11:11.5020404+03:00" queuing="2026-12-01T22:11:11.5020405+03:00" start="2026-12-01T22:11:11.0201603+03:00" finish="2026-12-01T22:11:11.5353904+03:00" />
+  <TestSettings name="default" id="61b9b741-da06-4fc8-ac09-c8d161367215">
+    <Deployment runDeploymentRoot="_cachy-pup_2026-12-01_22_11_11" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="c18982ce-beb6-437c-beb6-684502a37dff" testId="532eea26-5f09-e15b-0d5b-f44b74938d50" testName="SubtotalBelowDiscountThreshold_4999_99_NoDiscount" computerName="cachy-pup" duration="00:00:00.0000861" startTime="2026-12-01T22:11:11.4068827+03:00" endTime="2026-12-01T22:11:11.4070483+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c18982ce-beb6-437c-beb6-684502a37dff" />
+    <UnitTestResult executionId="2224bfdb-56d9-4b44-bcb0-1121654b4cbf" testId="500871e5-eb1e-54db-7c5b-537ee2114bda" testName="SubtotalNegative_ThrowsArgumentOutOfRangeException" computerName="cachy-pup" duration="00:00:00.0006127" startTime="2026-12-01T22:11:11.4527311+03:00" endTime="2026-12-01T22:11:11.4534032+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2224bfdb-56d9-4b44-bcb0-1121654b4cbf" />
+    <UnitTestResult executionId="2f4d2e75-4911-4511-905d-0b80e2eefc1a" testId="c1eba5db-888d-28ea-0fd9-6f9595536b3a" testName="SubtotalZero_RegularDelivery_TotalIs300" computerName="cachy-pup" duration="00:00:00.0000766" startTime="2026-12-01T22:11:11.4534311+03:00" endTime="2026-12-01T22:11:11.4535664+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2f4d2e75-4911-4511-905d-0b80e2eefc1a" />
+    <UnitTestResult executionId="04bc78d7-e45f-454a-a00f-da1a749bdfeb" testId="a61b82e4-8031-e6b1-a659-eff11e5aeda2" testName="LoyaltyDiscount_100_05_RoundsAwayFromZero" computerName="cachy-pup" duration="00:00:00.0000947" startTime="2026-12-01T22:11:11.4525631+03:00" endTime="2026-12-01T22:11:11.4527106+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="04bc78d7-e45f-454a-a00f-da1a749bdfeb" />
+    <UnitTestResult executionId="2685e633-56e7-4eaa-b5ee-41c4bc18f3b4" testId="7fcc6bfc-1a82-d528-3c7b-42bd87da6b77" testName="SubtotalAtFreeDeliveryThreshold_4000_FreeStandardDelivery" computerName="cachy-pup" duration="00:00:00.0000618" startTime="2026-12-01T22:11:11.4225314+03:00" endTime="2026-12-01T22:11:11.4226316+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2685e633-56e7-4eaa-b5ee-41c4bc18f3b4" />
+    <UnitTestResult executionId="6df160b6-2d17-4781-8c75-68100457e1a4" testId="52b574fa-5403-be32-6549-6f9326f48ff2" testName="ExpressDelivery_1000_Adds500" computerName="cachy-pup" duration="00:00:00.0000518" startTime="2026-12-01T22:11:11.4226473+03:00" endTime="2026-12-01T22:11:11.4227292+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6df160b6-2d17-4781-8c75-68100457e1a4" />
+    <UnitTestResult executionId="75c7e89f-d6eb-4b4c-9d9c-48eea0ed0145" testId="9f7ca313-be06-e1e3-7c75-429407ce51de" testName="SubtotalAboveDiscountThreshold_5000_01_Applies5Percent" computerName="cachy-pup" duration="00:00:00.0000952" startTime="2026-12-01T22:11:11.4221418+03:00" endTime="2026-12-01T22:11:11.4223453+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75c7e89f-d6eb-4b4c-9d9c-48eea0ed0145" />
+    <UnitTestResult executionId="67ad4a49-2055-4c62-b297-23dbe133dbbc" testId="fe6fa34b-04b2-4512-f037-48288fe6f1f3" testName="SubtotalAtMaximum_100000_IsAllowed" computerName="cachy-pup" duration="00:00:00.0000623" startTime="2026-12-01T22:11:11.4535835+03:00" endTime="2026-12-01T22:11:11.4536814+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67ad4a49-2055-4c62-b297-23dbe133dbbc" />
+    <UnitTestResult executionId="6ecfd7b7-370c-4c3d-a94d-8e322a4800c8" testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" testName="RegularOrder_1000WithoutLoyalty_TotalIs1300" computerName="cachy-pup" duration="00:00:00.0038605" startTime="2026-12-01T22:11:11.3825231+03:00" endTime="2026-12-01T22:11:11.4028864+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ecfd7b7-370c-4c3d-a94d-8e322a4800c8" />
+    <UnitTestResult executionId="9db959e8-4b01-4beb-8d44-27279776c72a" testId="5da65453-4ec7-4549-26e3-cf5fdd5e6bbe" testName="LoyaltyAndAmountDiscount_6000_UsesOnly10Percent" computerName="cachy-pup" duration="00:00:00.0003239" startTime="2026-12-01T22:11:11.4520591+03:00" endTime="2026-12-01T22:11:11.4525120+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9db959e8-4b01-4beb-8d44-27279776c72a">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;5400&gt;. Фактически: &lt;5100,00&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.LoyaltyAndAmountDiscount_6000_UsesOnly10Percent() in /home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 111
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="caccd45f-a4e3-4ae1-9fba-e9dac9a216e0" testId="a5e33feb-26cb-5b82-67da-711089d18e72" testName="SubtotalBelowFreeDeliveryThreshold_3999_99_Adds300" computerName="cachy-pup" duration="00:00:00.0000742" startTime="2026-12-01T22:11:11.4223736+03:00" endTime="2026-12-01T22:11:11.4225126+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="caccd45f-a4e3-4ae1-9fba-e9dac9a216e0" />
+    <UnitTestResult executionId="498d9ffa-a1f6-47ba-a9f2-869cc31d0b34" testId="7b0067fd-4146-dfa7-4510-5ef030c9cd9d" testName="SubtotalAtDiscountThreshold_5000_Applies5Percent" computerName="cachy-pup" duration="00:00:00.0147391" startTime="2026-12-01T22:11:11.4070710+03:00" endTime="2026-12-01T22:11:11.4220391+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="498d9ffa-a1f6-47ba-a9f2-869cc31d0b34">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;4750&gt;. Фактически: &lt;5000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.SubtotalAtDiscountThreshold_5000_Applies5Percent() in /home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 51
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f12729d6-060c-4e7e-8ee3-634efd27bebf" testId="70171198-134d-b576-643c-34e74f488435" testName="SubtotalAboveMaximum_ThrowsArgumentOutOfRangeException" computerName="cachy-pup" duration="00:00:00.0001415" startTime="2026-12-01T22:11:11.4536989+03:00" endTime="2026-12-01T22:11:11.4544654+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f12729d6-060c-4e7e-8ee3-634efd27bebf" />
+    <UnitTestResult executionId="5a49572d-7c6d-4e54-b932-4ba12a5ef980" testId="77e66c1f-f58e-9fac-2542-39f28afd9d72" testName="ExpressDelivery_4000_Adds500EvenWhenStandardDeliveryIsFree" computerName="cachy-pup" duration="00:00:00.0002577" startTime="2026-12-01T22:11:11.4227401+03:00" endTime="2026-12-01T22:11:11.4230366+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a49572d-7c6d-4e54-b932-4ba12a5ef980">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;4500&gt;. Фактически: &lt;4000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.ExpressDelivery_4000_Adds500EvenWhenStandardDeliveryIsFree() in /home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 101
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3ba6b7f3-46aa-4fa9-8cd1-1806536e8625" testId="8f179b90-cc32-7f96-ff32-a718cf531ef6" testName="LoyaltyCard_1000_ReducesGoodsBy10Percent" computerName="cachy-pup" duration="00:00:00.0002451" startTime="2026-12-01T22:11:11.4062204+03:00" endTime="2026-12-01T22:11:11.4066455+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ba6b7f3-46aa-4fa9-8cd1-1806536e8625" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ExpressDelivery_1000_Adds500" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="52b574fa-5403-be32-6549-6f9326f48ff2">
+      <Execution id="6df160b6-2d17-4781-8c75-68100457e1a4" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressDelivery_1000_Adds500" />
+    </UnitTest>
+    <UnitTest name="RegularOrder_1000WithoutLoyalty_TotalIs1300" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="f1162bb7-d75d-3049-9a15-efc939b2d84f">
+      <Execution id="6ecfd7b7-370c-4c3d-a94d-8e322a4800c8" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="RegularOrder_1000WithoutLoyalty_TotalIs1300" />
+    </UnitTest>
+    <UnitTest name="ExpressDelivery_4000_Adds500EvenWhenStandardDeliveryIsFree" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="77e66c1f-f58e-9fac-2542-39f28afd9d72">
+      <Execution id="5a49572d-7c6d-4e54-b932-4ba12a5ef980" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressDelivery_4000_Adds500EvenWhenStandardDeliveryIsFree" />
+    </UnitTest>
+    <UnitTest name="LoyaltyDiscount_100_05_RoundsAwayFromZero" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="a61b82e4-8031-e6b1-a659-eff11e5aeda2">
+      <Execution id="04bc78d7-e45f-454a-a00f-da1a749bdfeb" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyDiscount_100_05_RoundsAwayFromZero" />
+    </UnitTest>
+    <UnitTest name="SubtotalAboveDiscountThreshold_5000_01_Applies5Percent" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="9f7ca313-be06-e1e3-7c75-429407ce51de">
+      <Execution id="75c7e89f-d6eb-4b4c-9d9c-48eea0ed0145" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalAboveDiscountThreshold_5000_01_Applies5Percent" />
+    </UnitTest>
+    <UnitTest name="SubtotalBelowDiscountThreshold_4999_99_NoDiscount" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="532eea26-5f09-e15b-0d5b-f44b74938d50">
+      <Execution id="c18982ce-beb6-437c-beb6-684502a37dff" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalBelowDiscountThreshold_4999_99_NoDiscount" />
+    </UnitTest>
+    <UnitTest name="SubtotalAboveMaximum_ThrowsArgumentOutOfRangeException" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="70171198-134d-b576-643c-34e74f488435">
+      <Execution id="f12729d6-060c-4e7e-8ee3-634efd27bebf" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalAboveMaximum_ThrowsArgumentOutOfRangeException" />
+    </UnitTest>
+    <UnitTest name="LoyaltyCard_1000_ReducesGoodsBy10Percent" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="8f179b90-cc32-7f96-ff32-a718cf531ef6">
+      <Execution id="3ba6b7f3-46aa-4fa9-8cd1-1806536e8625" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyCard_1000_ReducesGoodsBy10Percent" />
+    </UnitTest>
+    <UnitTest name="SubtotalAtDiscountThreshold_5000_Applies5Percent" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="7b0067fd-4146-dfa7-4510-5ef030c9cd9d">
+      <Execution id="498d9ffa-a1f6-47ba-a9f2-869cc31d0b34" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalAtDiscountThreshold_5000_Applies5Percent" />
+    </UnitTest>
+    <UnitTest name="SubtotalAtFreeDeliveryThreshold_4000_FreeStandardDelivery" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="7fcc6bfc-1a82-d528-3c7b-42bd87da6b77">
+      <Execution id="2685e633-56e7-4eaa-b5ee-41c4bc18f3b4" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalAtFreeDeliveryThreshold_4000_FreeStandardDelivery" />
+    </UnitTest>
+    <UnitTest name="SubtotalZero_RegularDelivery_TotalIs300" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="c1eba5db-888d-28ea-0fd9-6f9595536b3a">
+      <Execution id="2f4d2e75-4911-4511-905d-0b80e2eefc1a" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalZero_RegularDelivery_TotalIs300" />
+    </UnitTest>
+    <UnitTest name="SubtotalNegative_ThrowsArgumentOutOfRangeException" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="500871e5-eb1e-54db-7c5b-537ee2114bda">
+      <Execution id="2224bfdb-56d9-4b44-bcb0-1121654b4cbf" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalNegative_ThrowsArgumentOutOfRangeException" />
+    </UnitTest>
+    <UnitTest name="SubtotalAtMaximum_100000_IsAllowed" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="fe6fa34b-04b2-4512-f037-48288fe6f1f3">
+      <Execution id="67ad4a49-2055-4c62-b297-23dbe133dbbc" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalAtMaximum_100000_IsAllowed" />
+    </UnitTest>
+    <UnitTest name="LoyaltyAndAmountDiscount_6000_UsesOnly10Percent" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="5da65453-4ec7-4549-26e3-cf5fdd5e6bbe">
+      <Execution id="9db959e8-4b01-4beb-8d44-27279776c72a" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyAndAmountDiscount_6000_UsesOnly10Percent" />
+    </UnitTest>
+    <UnitTest name="SubtotalBelowFreeDeliveryThreshold_3999_99_Adds300" storage="/home/psengx/документы/proghub/qahub/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="a5e33feb-26cb-5b82-67da-711089d18e72">
+      <Execution id="caccd45f-a4e3-4ae1-9fba-e9dac9a216e0" />
+      <TestMethod codeBase="/home/psengx/Документы/proghub/QAhub/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="SubtotalBelowFreeDeliveryThreshold_3999_99_Adds300" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="532eea26-5f09-e15b-0d5b-f44b74938d50" executionId="c18982ce-beb6-437c-beb6-684502a37dff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="500871e5-eb1e-54db-7c5b-537ee2114bda" executionId="2224bfdb-56d9-4b44-bcb0-1121654b4cbf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c1eba5db-888d-28ea-0fd9-6f9595536b3a" executionId="2f4d2e75-4911-4511-905d-0b80e2eefc1a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a61b82e4-8031-e6b1-a659-eff11e5aeda2" executionId="04bc78d7-e45f-454a-a00f-da1a749bdfeb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7fcc6bfc-1a82-d528-3c7b-42bd87da6b77" executionId="2685e633-56e7-4eaa-b5ee-41c4bc18f3b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="52b574fa-5403-be32-6549-6f9326f48ff2" executionId="6df160b6-2d17-4781-8c75-68100457e1a4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f7ca313-be06-e1e3-7c75-429407ce51de" executionId="75c7e89f-d6eb-4b4c-9d9c-48eea0ed0145" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe6fa34b-04b2-4512-f037-48288fe6f1f3" executionId="67ad4a49-2055-4c62-b297-23dbe133dbbc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" executionId="6ecfd7b7-370c-4c3d-a94d-8e322a4800c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5da65453-4ec7-4549-26e3-cf5fdd5e6bbe" executionId="9db959e8-4b01-4beb-8d44-27279776c72a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5e33feb-26cb-5b82-67da-711089d18e72" executionId="caccd45f-a4e3-4ae1-9fba-e9dac9a216e0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7b0067fd-4146-dfa7-4510-5ef030c9cd9d" executionId="498d9ffa-a1f6-47ba-a9f2-869cc31d0b34" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="70171198-134d-b576-643c-34e74f488435" executionId="f12729d6-060c-4e7e-8ee3-634efd27bebf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77e66c1f-f58e-9fac-2542-39f28afd9d72" executionId="5a49572d-7c6d-4e54-b932-4ba12a5ef980" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8f179b90-cc32-7f96-ff32-a718cf531ef6" executionId="3ba6b7f3-46aa-4fa9-8cd1-1806536e8625" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="15" executed="15" passed="12" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>

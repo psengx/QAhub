@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g9lCFvswnDc=",
+  "success": true,
+  "projectFilePath": "/home/psengx/Документы/proghub/QAhub/src/OrderPricing/OrderPricing.csproj",
+  "expectedPackageFiles": [
+    "/home/psengx/.nuget/packages/microsoft.netcore.app.ref/8.0.33/microsoft.netcore.app.ref.8.0.33.nupkg.sha512",
+    "/home/psengx/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.33/microsoft.aspnetcore.app.ref.8.0.33.nupkg.sha512"
+  ],
+  "logs": []
+}
