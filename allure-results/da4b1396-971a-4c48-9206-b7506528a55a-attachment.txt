@@ -1,0 +1,12 @@
+'POST example'
+'https://petstore.swagger.io/v2/store/order'
+200
+'OK'
+'{"id":1667578726,"petId":1,"quantity":1,"shipDate":"2026-12-02T19:04:13.142+0000","status":"placed","complete":true}'
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/store/order/1667578726'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"1667578726"}'
+'**********'

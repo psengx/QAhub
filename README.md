@@ -19,3 +19,26 @@ pip install -r requirements.txt
 ```bash
 python -m pytest -v
 ```
+
+## Allure-отчёт
+
+Сохранить результаты тестирования:
+
+```bash
+python -m pytest --alluredir=allure-results
+```
+
+Открыть отчёт на http://localhost:39589:
+
+```bash
+allure serve allure-results
+```
+
+### Скриншот отчёта:
+![screenshot](image.png)
+
+## Pydantic
+
+Модели `User` и `Order` находятся в `api_testing/models.py`.
+Тестовые данные создаются через эти модели, проходят валидацию и
+преобразуются в JSON с помощью `model_dump(mode="json")`.

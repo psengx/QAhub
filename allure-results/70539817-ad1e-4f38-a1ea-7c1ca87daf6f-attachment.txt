@@ -1,0 +1,12 @@
+'POST example'
+'https://petstore.swagger.io/v2/user'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"7611373"}'
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/user/qa_f04b9369ed'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"qa_f04b9369ed"}'
+'**********'

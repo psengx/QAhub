@@ -1,0 +1,24 @@
+'POST example'
+'https://petstore.swagger.io/v2/user'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"1635397763"}'
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/user/qa_0cd44a6a52'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"qa_0cd44a6a52"}'
+'**********'
+'GET example'
+'https://petstore.swagger.io/v2/user/qa_0cd44a6a52'
+404
+'Not Found'
+'{"code":1,"type":"error","message":"User not found"}'
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/user/qa_0cd44a6a52'
+404
+'Not Found'
+''
+'**********'

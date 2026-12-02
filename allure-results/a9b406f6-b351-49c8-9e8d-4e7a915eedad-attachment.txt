@@ -1,0 +1,8 @@
+'GET example'
+'https://petstore.swagger.io/v2/store/inventory'
+200
+'OK'
+('{"sold":37,"AAA":1,"string":481,"sold ":1,"NOT '
+ 'available":1,"unavailable":2,"pending":10,"available":410,"peric":20,"0":1,"Non '
+ 'available":1,"null":2,"0.5":1,"true":1,"8":1}')
+'**********'
