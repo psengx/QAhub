@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "9BrYlMqT3yM=",
+  "dgSpecHash": "HihCxMKNDVc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\d.matveeva\\Documents\\kt6qa24.3\\microsoft-todo-api\\aspnetcore\\tutorials\\min-web-api\\samples\\10.x\\TodoApi_VSC_Scalar\\TodoApi.csproj",
+  "projectFilePath": "/home/psengx/Документы/proghub/QAhub/microsoft-todo-api/aspnetcore/tutorials/min-web-api/samples/10.x/TodoApi_VSC_Scalar/TodoApi.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.13\\microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.13\\microsoft.entityframeworkcore.10.0.13.nupkg.sha512",
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.13\\microsoft.entityframeworkcore.abstractions.10.0.13.nupkg.sha512",
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.13\\microsoft.entityframeworkcore.analyzers.10.0.13.nupkg.sha512",
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.13\\microsoft.entityframeworkcore.inmemory.10.0.13.nupkg.sha512",
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
-    "C:\\Users\\d.matveeva\\.nuget\\packages\\scalar.aspnetcore\\2.8.10\\scalar.aspnetcore.2.8.10.nupkg.sha512"
+    "/home/psengx/.nuget/packages/microsoft.aspnetcore.openapi/10.0.13/microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
+    "/home/psengx/.nuget/packages/microsoft.entityframeworkcore/10.0.13/microsoft.entityframeworkcore.10.0.13.nupkg.sha512",
+    "/home/psengx/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.13/microsoft.entityframeworkcore.abstractions.10.0.13.nupkg.sha512",
+    "/home/psengx/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.13/microsoft.entityframeworkcore.analyzers.10.0.13.nupkg.sha512",
+    "/home/psengx/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.13/microsoft.entityframeworkcore.inmemory.10.0.13.nupkg.sha512",
+    "/home/psengx/.nuget/packages/microsoft.openapi/2.12.2/microsoft.openapi.2.12.2.nupkg.sha512",
+    "/home/psengx/.nuget/packages/scalar.aspnetcore/2.8.10/scalar.aspnetcore.2.8.10.nupkg.sha512"
   ],
   "logs": []
 }
