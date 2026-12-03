@@ -11,3 +11,4 @@
 - КТ №5: [ссылка](https://github.com/psengx/QAhub/tree/kt5)
 - КТ №6: [ссылка](https://github.com/psengx/QAhub/tree/kt6)
 - КТ №7: [ссылка](https://github.com/psengx/QAhub/tree/kt7)
+- KT №8: [ссылка](https://github.com/psengx/QAhub/tree/kt8)
