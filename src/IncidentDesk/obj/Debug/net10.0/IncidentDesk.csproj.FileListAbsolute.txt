@@ -1,0 +1,12 @@
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/bin/Debug/net10.0/IncidentDesk.deps.json
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/bin/Debug/net10.0/IncidentDesk.dll
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/bin/Debug/net10.0/IncidentDesk.pdb
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.GeneratedMSBuildEditorConfig.editorconfig
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.AssemblyInfoInputs.cache
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.AssemblyInfo.cs
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.csproj.CoreCompileInputs.cache
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.sourcelink.json
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.dll
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/refint/IncidentDesk.dll
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/IncidentDesk.pdb
+/home/psengx/Документы/proghub/QAhub/src/IncidentDesk/obj/Debug/net10.0/ref/IncidentDesk.dll
